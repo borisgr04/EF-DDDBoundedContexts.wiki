@@ -11,3 +11,6 @@ To enable migrations for 'EF_DDDBoundedContexts.RecurosHumanosContext', use Enab
 Enable-Migrations -ContextTypeName EF_DDDBoundedContexts.CompanyContext
 
 
+3. Agregar otro contexto que acceda a otra base de datos
+Enable-Migrations -ContextTypeName EF_DDDBoundedContexts.SeguridadContext
+
