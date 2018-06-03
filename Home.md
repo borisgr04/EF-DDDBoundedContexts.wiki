@@ -12,6 +12,7 @@ Enable-Migrations -ContextTypeName EF_DDDBoundedContexts.CompanyContext
 
 
 3. Agregar otro contexto que acceda a otra base de datos
-
+??
 Enable-Migrations -ContextTypeName EF_DDDBoundedContexts.SeguridadContext –MigrationDirectory:SeguridadContextMigrations 
+Add-migration –configuration Console.App.EmployeeContextMigrations.Configuration "migration name" 
 
