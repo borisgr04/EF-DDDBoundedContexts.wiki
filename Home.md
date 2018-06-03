@@ -24,3 +24,6 @@ Add-Migration -configuration EF_DDDBoundedContexts.MigrationsSeguridadContext.Co
 Update-Database
 Update-Database -configuration EF_DDDBoundedContexts.MigrationsSeguridadContext.Configuration -Verbose
 
+
+***Pendiente
+https://msdn.microsoft.com/en-us/magazine/dn802601.aspx
