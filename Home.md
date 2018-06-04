@@ -27,3 +27,11 @@ Update-Database -configuration EF_DDDBoundedContexts.MigrationsSeguridadContext.
 
 ***Pendiente
 https://msdn.microsoft.com/en-us/magazine/dn802601.aspx
+
+
+
+****Si tiene EF Core y EF
+Como aplicar migrations para EF
+Entityframework\Add-Migration 
+EntityFramework\Update-Database
+
